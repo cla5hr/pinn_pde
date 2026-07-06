@@ -1,0 +1,17 @@
+{
+  "problem": "heat",
+  "relative_l2_error": 0.000499,
+  "max_abs_error": 0.002171,
+  "grid": {
+    "nx": 256,
+    "nt": 100
+  },
+  "reference": "analytical",
+  "final_train_loss": 4.52e-06,
+  "hidden_layers": [
+    64,
+    64,
+    64,
+    64
+  ]
+}

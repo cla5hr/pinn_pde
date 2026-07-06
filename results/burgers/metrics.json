@@ -1,0 +1,17 @@
+{
+  "problem": "burgers",
+  "relative_l2_error": 0.025857,
+  "max_abs_error": 0.177694,
+  "grid": {
+    "nx": 256,
+    "nt": 100
+  },
+  "reference": "finite-difference",
+  "final_train_loss": 7.89e-05,
+  "hidden_layers": [
+    64,
+    64,
+    64,
+    64
+  ]
+}
