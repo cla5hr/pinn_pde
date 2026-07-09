@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pinn-physics"
+version = "0.1.0"
+description = "Physics-Informed Neural Networks (PINNs) for PDEs: heat equation and viscous Burgers."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Sashank Talluri" }]
+license = { text = "MIT" }
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "typer>=0.12",
+    "rich>=13.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+pinn = "pinn.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["pinn*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
